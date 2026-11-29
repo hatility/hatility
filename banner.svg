@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="240" viewBox="0 0 846 240" role="img" aria-label="하틸리티 · 작은 웹 도구 공방">
+  <title>하틸리티 · 작은 웹 도구 공방</title>
+  <rect width="846" height="240" rx="20" fill="#DCE5FF"/>
+
+  <!-- 글 -->
+  <g font-family="-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif" fill="#0F1626">
+    <rect x="48" y="43" width="14" height="14" rx="4" fill="#FF5B1F"/>
+    <rect x="66" y="43" width="14" height="14" rx="4" fill="#FFD23F"/>
+    <rect x="84" y="43" width="14" height="14" rx="4" fill="#40DF9A"/>
+    <text x="110" y="55.5" font-size="15" font-weight="700" letter-spacing="1.5">HATILITY</text>
+    <text x="46" y="113" font-size="46" font-weight="800">하틸리티</text>
+    <text x="48" y="146" font-size="19" font-weight="500" fill="#2A3657">필요한 도구를 상자에 담아 내보내는 작은 웹 도구 공방</text>
+  </g>
+  <rect x="48" y="164" width="226" height="34" rx="10" fill="#0F1626"/>
+  <text x="64" y="186" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#40DF9A">$ docker compose up -d<tspan fill="#FF5B1F">_</tspan></text>
+
+  <!-- 마스코트 -->
+  <g transform="translate(554.5 -44.5) scale(0.17)">
+    <ellipse cx="966" cy="1540" rx="374" ry="26" fill="#BCC7E0"/>
+    <path d="M700 742 Q470 850 553 1020" fill="none" stroke="#0F1626" stroke-width="44" stroke-linecap="round"/>
+    <path d="M1232 742 Q1462 850 1379 1020" fill="none" stroke="#0F1626" stroke-width="44" stroke-linecap="round"/>
+    <g stroke="#0F1626" stroke-width="18">
+      <rect x="711" y="572" width="242" height="196" rx="24" fill="#FF5B1F"/>
+      <rect x="978" y="572" width="242" height="196" rx="24" fill="#FFD23F"/>
+      <rect x="845" y="380" width="242" height="196" rx="24" fill="#40DF9A"/>
+    </g>
+    <rect x="824" y="582" width="16" height="178" fill="#0F1626" opacity=".3"/>
+    <rect x="1092" y="582" width="16" height="178" fill="#0F1626" opacity=".3"/>
+    <rect x="958" y="390" width="16" height="178" fill="#0F1626" opacity=".3"/>
+    <rect x="749" y="1400" width="87" height="112" rx="30" fill="#0F1626"/>
+    <rect x="1096" y="1400" width="87" height="112" rx="30" fill="#0F1626"/>
+    <rect x="553" y="773" width="826" height="669" rx="85" fill="#0F1626"/>
+    <path d="M553 915 V858 A85 85 0 0 1 638 773 H1294 A85 85 0 0 1 1379 858 V915 Z" fill="#1D2740"/>
+    <circle cx="651" cy="845" r="22" fill="#FF5B1F"/>
+    <circle cx="714" cy="845" r="22" fill="#FFD23F"/>
+    <circle cx="777" cy="845" r="22" fill="#40DF9A"/>
+    <rect x="812" y="997" width="55" height="95" rx="27" fill="#fff"/>
+    <rect x="1064" y="997" width="55" height="95" rx="27" fill="#fff"/>
+    <path d="M905 1159 Q965 1212 1025 1159" fill="none" stroke="#fff" stroke-width="22" stroke-linecap="round"/>
+    <rect x="645" y="1310" width="150" height="26" rx="13" fill="#40DF9A"/>
+    <rect x="812" y="1310" width="40" height="26" rx="6" fill="#FF5B1F"/>
+  </g>
+</svg>
